@@ -1,0 +1,23 @@
+-- =====================================================================
+-- DOKUMENTASI SAJA — jangan dijalankan di database yang sudah berjalan.
+--
+-- File ini mencatat perubahan skema yang SUDAH diterapkan pada database
+-- aplikasi: kolom `orders.payment_method`, yang dipakai oleh
+-- proses/order_proses.php dan grafik "Metode pembayaran" di dashboard admin.
+-- smartclean.sql (skema awal) tidak memuat kolom ini.
+--
+-- Semua perintah ALTER di bawah sengaja DIKOMENTARI, sehingga menjalankan
+-- file ini tidak akan gagal dan tidak mengubah apa pun.
+--
+-- Cara memeriksa apakah kolomnya sudah ada:
+--   SHOW COLUMNS FROM orders LIKE 'payment_method';
+--   Hasil yang diharapkan: ENUM('transfer_bank','ewallet','qris','cod') NOT NULL DEFAULT 'cod'
+--
+-- Hanya jika kolom BELUM ada (misalnya di instalasi baru dari smartclean.sql),
+-- hapus tanda komentar pada perintah di bawah lalu jalankan SATU KALI:
+--
+-- ALTER TABLE orders
+--   ADD COLUMN payment_method ENUM('transfer_bank','ewallet','qris','cod')
+--   NOT NULL DEFAULT 'cod'
+--   AFTER notes;
+-- =====================================================================
