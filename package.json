@@ -1,0 +1,29 @@
+{
+  "name": "smartclean",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run --browser chrome",
+    "cy:run:headed": "cypress run --browser chrome --headed"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eefivxn/Smart-clean.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/eefivxn/Smart-clean/issues"
+  },
+  "homepage": "https://github.com/eefivxn/Smart-clean#readme",
+  "devDependencies": {
+    "cypress": "^16.5.0"
+  }
+}
